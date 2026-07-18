@@ -62,6 +62,7 @@ let korilgan = 0;
 let korilmagan = 0;
 
 for (const movie of movies) {
+    jami++
     const li = document.createElement("li")
     const h2 = document.createElement("h2")
     const genre = document.createElement("p")
@@ -88,7 +89,6 @@ for (const movie of movies) {
     li.append(rating)
     li.append(status)
     movieList.append(li)
-    jami++
 }
 
 for (const movie of movies) {
