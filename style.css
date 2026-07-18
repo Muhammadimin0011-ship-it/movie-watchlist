@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#summary {
+  font-weight: bold;
+}
+
+#movie-list,
+#recommended-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+#movie-list li,
+#recommended-list li {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+#movie-list li h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+#movie-list li p {
+  margin: 5px 0;
+}
+
+span {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.watched {
+  border-left: 5px solid green;
+}
+
+.watched span {
+  background: green;
+}
+
+.not-watched {
+  border-left: 5px solid red;
+}
+
+.not-watched span {
+  background: red;
+}
+
+h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
