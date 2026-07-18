@@ -99,5 +99,5 @@ for (const movie of movies) {
         recommendedList.append(li)
     }
 
-    movieList.append(li)
+    recommendedList.append(li)
 }
